@@ -1,0 +1,13 @@
+# Sensitive and local files
+.env
+*.key
+*.pem
+*.token
+local/
+data/raw/
+outputs/
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
